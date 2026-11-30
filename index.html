@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Deny Yudo Wahyudi, S.Pd, M.Hum — Portofolio Akademik &amp; Riset</title>
+  <meta name="description" content="Portofolio Akademik Dr. Deny Yudo Wahyudi, S.Pd, M.Hum — Lektor Kepala, Wakil Dekan II Fakultas Ilmu Sosial Universitas Negeri Malang, Arkeolog & Peneliti Digital Heritage." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Mobile Nav Toggle -->
+  <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Buka Navigasi" aria-expanded="false">
+    <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+    <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="18" y1="6" x2="6" y2="18"></line>
+      <line x1="6" y1="6" x2="18" y2="18"></line>
+    </svg>
+  </button>
+
+  <!-- Mobile Backdrop -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- Floating Left Sidebar Navigation -->
+  <aside class="sidebar" id="sidebar" aria-label="Navigasi Utama">
+    <nav class="sidebar-nav">
+      <ul class="nav-list">
+        <li>
+          <a href="#home" class="nav-link active" data-section="home">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"></path>
+            </svg>
+            <span>Beranda</span>
+          </a>
+        </li>
+        <li>
+          <a href="#about" class="nav-link" data-section="about">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M5 20a7 7 0 0 1 14 0"></path>
+            </svg>
+            <span>Profil</span>
+          </a>
+        </li>
+        <li>
+          <a href="#resume" class="nav-link" data-section="resume">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="8" y1="13" x2="16" y2="13"></line>
+              <line x1="8" y1="17" x2="13" y2="17"></line>
+            </svg>
+            <span>Resume</span>
+          </a>
+        </li>
+        <li>
+          <a href="#portfolio" class="nav-link" data-section="portfolio">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+              <circle cx="8.5" cy="9.5" r="1.5"></circle>
+              <path d="M21 15l-5-5L5 20"></path>
+            </svg>
+            <span>Karya &amp; Riset</span>
+          </a>
+        </li>
+        <li>
+          <a href="#services" class="nav-link" data-section="services">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="5" rx="1.5"></rect>
+              <rect x="3" y="11" width="18" height="5" rx="1.5"></rect>
+              <line x1="7" y1="20" x2="17" y2="20"></line>
+            </svg>
+            <span>Keahlian</span>
+          </a>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-link dropdown-toggle" id="dropdownToggle" aria-expanded="false">
+            <span class="dropdown-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="6" rx="1.5"></rect>
+                <rect x="3" y="14" width="18" height="6" rx="1.5"></rect>
+                <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                <line x1="7" y1="17" x2="7.01" y2="17"></line>
+              </svg>
+              <span>Arsip CV</span>
+            </span>
+            <span class="chevron-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </span>
+          </button>
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="#portfolio" data-archive="penelitian">Penelitian (59)</a></li>
+            <li><a href="#portfolio" data-archive="jurnal">Publikasi Jurnal (38)</a></li>
+            <li><a href="#portfolio" data-archive="pengabdian">Pengabdian (21)</a></li>
+            <li><a href="#portfolio" data-archive="haki">Hak Cipta / HaKI (42)</a></li>
+            <li><a href="#portfolio" data-archive="buku">Karya Buku (7)</a></li>
+            <li><a href="#portfolio" data-archive="seminar">Seminar Ilmiah (20)</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#contact" class="nav-link" data-section="contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <polyline points="3 7 12 13 21 7"></polyline>
+            </svg>
+            <span>Kontak</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar-socials">
+      <a href="mailto:deny.yudo.fis@um.ac.id" aria-label="Email UM" title="Email: deny.yudo.fis@um.ac.id">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <polyline points="3 7 12 13 21 7"></polyline>
+        </svg>
+      </a>
+      <a href="https://scholar.google.co.id/citations?hl=id&user=DC0uk84AAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+        </svg>
+      </a>
+      <a href="#portfolio" data-archive="jurnal" aria-label="Publikasi Jurnal" title="38 Publikasi Jurnal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+      </a>
+      <a href="#portfolio" data-archive="haki" aria-label="Hak Kekayaan Intelektual" title="42 Sertifikat HaKI">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="6"></circle>
+          <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+        </svg>
+      </a>
+      <a href="#contact" aria-label="Lokasi FIS UM" title="Fakultas Ilmu Sosial UM">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+      </a>
+    </div>
+
+    <div class="lang-switcher" aria-label="Pilih Bahasa">
+      <a href="index.html" class="lang-btn active" lang="id">ID</a>
+      <a href="index-en.html" class="lang-btn" lang="en">EN</a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero-section">
+      <div class="hero-bg-circle circle-top-right" aria-hidden="true"></div>
+      <div class="hero-bg-circle circle-bottom-left" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <h1 class="hero-brand">Arkeo<span class="brand-underline">Folio</span></h1>
+          <h2 class="hero-name">Dr. Deny Yudo Wahyudi, S.Pd, M.Hum</h2>
+          <p class="hero-role">
+            Saya seorang <span class="typed-underline"><span id="typedRole">Lektor Kepala FIS UM</span><span class="typed-cursor">|</span></span>
+          </p>
+          <p class="hero-description">
+            Akademisi, arkeolog, dan Wakil Dekan II Fakultas Ilmu Sosial Universitas Negeri Malang. Berfokus pada kajian percandian Jawa Timur, sejarah persilangan budaya maritim Nusantara, serta inovasi digital heritage berbasis VR, AR, dan geospasial.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#portfolio" class="btn btn-primary-pill">Lihat Karya &amp; Riset</a>
+            <a href="#contact" class="btn btn-outline-pill">Hubungi Saya</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://www.instagram.com/vidya.loka_?lqvp=MXQ2ODZsMGF6MXA3dQ%3D%3D&utm_source=qr" id="instagramLink" class="social-circle" title="Instagram (Link menyusul)" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://scholar.google.co.id/citations?hl=id&user=DC0uk84AAAAJ" target="_blank" rel="noopener noreferrer" class="social-circle" title="Google Scholar — Deny Yudo Wahyudi" aria-label="Google Scholar">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+              </svg>
+            </a>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=57963749400" target="_blank" rel="noopener noreferrer" class="social-circle" title="Scopus — Wahyudi, D. Y. (57963749400)" aria-label="Scopus Author Profile">
+              <span class="behance-mark">SC</span>
+            </a>
+            <a href="https://vimeo.com/user266325467" target="_blank" rel="noopener noreferrer" class="social-circle" title="Vimeo" aria-label="Vimeo">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.977 6.416c-.105 2.338-1.739 5.543-4.894 9.609C15.906 19.07 13.07 21 10.63 21c-1.511 0-2.79-1.395-3.834-4.19-2.1-7.68-2.996-12.19-5.396-12.19-.178 0-.8.374-1.866 1.117L0 5.73c1.3-1.14 2.586-2.282 3.853-3.4C5.502.816 6.713.136 7.49.06c2.012-.194 3.252 1.182 3.72 4.123.504 3.172.854 5.146 1.047 5.922.582 2.643 1.222 3.965 1.916 3.965.542 0 1.355-.856 2.44-2.57 1.085-1.714 1.666-3.019 1.746-3.917.155-1.483-.428-2.226-1.746-2.226-.622 0-1.263.142-1.925.426C15.986 2.3 18.397.6 21.654.472c2.413-.095 3.553 1.634 3.42 5.19-.003.252-.038.52-.097.754z"/></svg>
+            </a>
+            <a href="mailto:deny.yudo.fis@um.ac.id" class="social-circle" title="Email Resmi UM" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <polyline points="3 7 12 13 21 7"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-portrait-wrapper">
+            <div class="hero-portrait-shadow" aria-hidden="true"></div>
+            <img src="assets/deny-yudo-portrait.jpg" alt="Dr. Deny Yudo Wahyudi, S.Pd, M.Hum di situs candi" class="hero-portrait" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT / PROFIL SECTION ==================== -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <!-- Left Profile Card -->
+        <div class="about-profile-card reveal">
+          <div class="about-avatar-wrap">
+            <img src="assets/deny-yudo-avatar.jpg" alt="Foto Dr. Deny Yudo Wahyudi" class="about-avatar" />
+            <span class="verified-badge" title="Dosen Tersertifikasi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+          </div>
+          <h3 class="profile-name">Dr. Deny Yudo Wahyudi, S.Pd, M.Hum</h3>
+          <p class="profile-role">Lektor Kepala • Wakil Dekan II FIS UM</p>
+
+          <div class="profile-contact-list">
+            <div class="profile-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                <polyline points="3 7 12 13 21 7"></polyline>
+              </svg>
+              <span>deny.yudo.fis@um.ac.id</span>
+            </div>
+            <div class="profile-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="2" width="16" height="20" rx="1"></rect>
+                <line x1="9" y1="7" x2="10" y2="7"></line>
+                <line x1="14" y1="7" x2="15" y2="7"></line>
+                <line x1="9" y1="11" x2="10" y2="11"></line>
+                <line x1="14" y1="11" x2="15" y2="11"></line>
+              </svg>
+              <span>Fakultas Ilmu Sosial, UM</span>
+            </div>
+            <div class="profile-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Jl. Semarang No. 5, Malang</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Info Content -->
+        <div class="about-info reveal">
+          <span class="pill-badge">Profil Akademik</span>
+          <h2 class="about-heading">Menjembatani Warisan Sejarah Nusantara dengan Inovasi Digital</h2>
+          <p class="about-text">
+            Menyelesaikan studi Sarjana Pendidikan Sejarah di IKIP Malang (1998) serta Magister (2005) dan Doktor Arkeologi di Universitas Indonesia (2022), Dr. Deny Yudo Wahyudi mengabdikan keilmuannya di Fakultas Ilmu Sosial Universitas Negeri Malang dengan jabatan fungsional Lektor Kepala (Pembina Utama Muda / IV/c).
+          </p>
+          <p class="about-text">
+            Selain mengemban amanah sebagai Wakil Dekan II Fakultas Ilmu Sosial UM (2022–2027), beliau aktif memimpin riset multidisiplin—mulai dari kajian ikonografi relief candi Jawa Timur, sejarah maritim Kepulauan Rempah dan Tidore, hingga konservasi virtual berbasis VR, AR, dan GIS di UNESCO Global Geopark Ijen.
+          </p>
+
+          <!-- Stats Card -->
+          <div class="stats-card">
+            <div class="stat-item">
+              <span class="stat-number">59</span>
+              <span class="stat-label">Proyek Penelitian</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">38</span>
+              <span class="stat-label">Artikel Jurnal</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">42</span>
+              <span class="stat-label">Hak Cipta (HaKI)</span>
+            </div>
+          </div>
+
+          <!-- Key Details Grid -->
+          <div class="about-meta-grid">
+            <div class="meta-item">
+              <span class="meta-label">Jabatan &amp; Pangkat</span>
+              <span class="meta-value">Lektor Kepala • Pembina Utama Muda (IV/c)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Pendidikan Tertinggi</span>
+              <span class="meta-value">S3 Arkeologi, Universitas Indonesia (2022)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Tempat, Tanggal Lahir</span>
+              <span class="meta-value">Jakarta, 15 Juli 1974</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn-primary-rect" id="downloadResumeBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Unduh Ringkasan CV</span>
+            </button>
+            <a href="#contact" class="btn btn-outline-rect">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>Kolaborasi &amp; Kontak</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESUME SECTION ==================== -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-title-wrap">
+            <span class="title-line"></span>
+            <h2 class="section-title">Resume</h2>
+            <span class="title-line"></span>
+          </div>
+          <p class="section-subtitle">
+            Riwayat pendidikan, jabatan manajemen akademik, rekognisi internasional, dan identitas kepakaran di Universitas Negeri Malang.
+          </p>
+        </div>
+
+        <div class="resume-grid">
+          <!-- Left Summary Card -->
+          <aside class="resume-card reveal">
+            <div class="resume-photo-wrap">
+              <img src="assets/deny-yudo-temple.jpg" alt="Dr. Deny Yudo Wahyudi di Candi" class="resume-photo resume-photo-temple" />
+            </div>
+
+            <div class="resume-block">
+              <h3 class="resume-card-heading">Ringkasan Profesional</h3>
+              <p class="resume-summary-text">
+                Lektor Kepala (IV/c) yang memadukan kajian arkeologi, sejarah maritim Nusantara, dan teknologi pembelajaran digital (VR/AR/GIS) dalam Tri Dharma Perguruan Tinggi.
+              </p>
+            </div>
+
+            <div class="resume-block">
+              <h3 class="resume-card-heading">Identitas &amp; Kontak</h3>
+              <ul class="resume-contact-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Jl. Semarang No. 5, Malang</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <polyline points="3 7 12 13 21 7"></polyline>
+                  </svg>
+                  <span>deny.yudo.fis@um.ac.id</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="resume-block">
+              <h3 class="resume-card-heading">Kompetensi Utama</h3>
+              <div class="skill-bars">
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Arkeologi &amp; Ikonografi Candi</span>
+                    <span>98%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" style="width: 98%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Sejarah Maritim &amp; Budaya</span>
+                    <span>95%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" style="width: 95%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Digital Heritage (VR / AR / GIS)</span>
+                    <span>90%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" style="width: 90%;"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-header">
+                    <span>Manajemen &amp; Kepemimpinan FIS</span>
+                    <span>92%</span>
+                  </div>
+                  <div class="skill-track">
+                    <div class="skill-fill" style="width: 92%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Right Timeline -->
+          <div class="resume-timelines reveal">
+            <!-- Jabatan Manajemen & Rekognisi -->
+            <div class="timeline-group">
+              <h3 class="timeline-group-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+                </svg>
+                <span>Jabatan Manajemen &amp; Rekognisi Ilmiah</span>
+              </h3>
+
+              <div class="timeline-list">
+                <article class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <h4 class="timeline-title">Wakil Dekan II Fakultas Ilmu Sosial</h4>
+                  <p class="timeline-period">2022 - 2027</p>
+                  <p class="timeline-org">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="4" y="2" width="16" height="20" rx="1"></rect>
+                      <line x1="9" y1="7" x2="10" y2="7"></line>
+                      <line x1="14" y1="7" x2="15" y2="7"></line>
+                      <line x1="9" y1="11" x2="10" y2="11"></line>
+                      <line x1="14" y1="11" x2="15" y2="11"></line>
+                    </svg>
+                    <span>Universitas Negeri Malang</span>
+                  </p>
+                  <ul class="timeline-bullets">
+                    <li>Mengelola tata kelola sumber daya, perencanaan strategis, dan transformasi Zona Integritas di Fakultas Ilmu Sosial.</li>
+                    <li>Mendorong akselerasi riset kolaboratif internasional (UM–PSU, RKI, EQUITY, DPPM) serta hilirisasi produk digital heritage.</li>
+                    <li>Membina ekosistem laboratorium sejarah digital, museum pembelajaran, dan pengabdian masyarakat berbasis PPG &amp; MGMP.</li>
+                  </ul>
+                </article>
+
+                <article class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <h4 class="timeline-title">Kepala Laboratorium Sejarah (SEJ) FIS</h4>
+                  <p class="timeline-period">2015 - 2019</p>
+                  <p class="timeline-org">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="4" y="2" width="16" height="20" rx="1"></rect>
+                      <line x1="9" y1="7" x2="10" y2="7"></line>
+                      <line x1="14" y1="7" x2="15" y2="7"></line>
+                    </svg>
+                    <span>Fakultas Ilmu Sosial, Universitas Negeri Malang</span>
+                  </p>
+                  <ul class="timeline-bullets">
+                    <li>Mengembangkan koleksi laboratorium sejarah sebagai sumber belajar abad 21 dan fondasi digitalisasi museum edukasi.</li>
+                    <li>Memfasilitasi praktikum arkeologi, sejarah lokal, dan pemetaan spasial situs sejarah bagi mahasiswa.</li>
+                  </ul>
+                </article>
+
+                <article class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <h4 class="timeline-title">Reviewer Jurnal Internasional, Keynote &amp; Visiting Research</h4>
+                  <p class="timeline-period">2023 - 2025</p>
+                  <p class="timeline-org">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <line x1="2" y1="12" x2="22" y2="12"></line>
+                      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <span>Forum Akademik Internasional</span>
+                  </p>
+                  <ul class="timeline-bullets">
+                    <li>Reviewer pada Jurnal <em>Frontiers in Education</em> (2025) dan Jurnal <em>Cogent Arts &amp; Humanities</em> (2025).</li>
+                    <li>Keynote Speaker pada The 5th ICHSS (2024) serta Presenter di Critical Island Studies (2023) &amp; 20 seminar internasional.</li>
+                    <li>Melaksanakan program Visiting Research (2023) dan kolaborasi Matching Fund UM &amp; Pangasinan State University (2024).</li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+
+            <!-- Riwayat Pendidikan -->
+            <div class="timeline-group">
+              <h3 class="timeline-group-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10l-10-5L2 10l10 5 10-5z"></path>
+                  <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"></path>
+                </svg>
+                <span>Riwayat Pendidikan</span>
+              </h3>
+
+              <div class="timeline-list">
+                <article class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <h4 class="timeline-title">S3 — Program Doktor Arkeologi</h4>
+                  <p class="timeline-period">Lulus 2022</p>
+                  <p class="timeline-org">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="4" y="2" width="16" height="20" rx="1"></rect>
+                      <line x1="9" y1="7" x2="10" y2="7"></line>
+                      <line x1="14" y1="7" x2="15" y2="7"></line>
+                    </svg>
+                    <span>Universitas Indonesia</span>
+                  </p>
+                  <p class="timeline-desc">
+                    Memperdalam kajian arkeologi Nusantara, konsep Siwa-Buddha, serta analisis fungsional dan ikonografi relief candi masa Singhasari-Majapahit.
+                  </p>
+                </article>
+
+                <article class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <h4 class="timeline-title">S2 — Program Magister Arkeologi (M.Hum)</h4>
+                  <p class="timeline-period">Lulus 2005</p>
+                  <p class="timeline-org">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="4" y="2" width="16" height="20" rx="1"></rect>
+                      <line x1="9" y1="7" x2="10" y2="7"></line>
+                      <line x1="14" y1="7" x2="15" y2="7"></line>
+                    </svg>
+                    <span>Universitas Indonesia, Jakarta</span>
+                  </p>
+                  <p class="timeline-desc">
+                    Bidang Ilmu Arkeologi dengan fokus pada tinggalan arsitektur sakral, tradisi budaya material, dan dinamika masyarakat Jawa Kuna.
+                  </p>
+                </article>
+
+                <article class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <h4 class="timeline-title">S1 — Sarjana Pendidikan Sejarah (S.Pd)</h4>
+                  <p class="timeline-period">Lulus 1998</p>
+                  <p class="timeline-org">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="4" y="2" width="16" height="20" rx="1"></rect>
+                      <line x1="9" y1="7" x2="10" y2="7"></line>
+                      <line x1="14" y1="7" x2="15" y2="7"></line>
+                    </svg>
+                    <span>IKIP Malang (Universitas Negeri Malang)</span>
+                  </p>
+                  <p class="timeline-desc">
+                    Landasan pedagogik pendidikan sejarah yang menjadi fondasi pengembangan kurikulum, bahan ajar kontekstual, dan media edukasi sejarah inovatif.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PORTFOLIO / KARYA & RISET SECTION ==================== -->
+    <section id="portfolio" class="section portfolio-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-title-wrap">
+            <span class="title-line"></span>
+            <h2 class="section-title">Karya &amp; Riset</h2>
+            <span class="title-line"></span>
+          </div>
+          <p class="section-subtitle">
+            Rekam jejak Tri Dharma Perguruan Tinggi: 59 proyek penelitian, 38 publikasi jurnal (termasuk Scopus Q1–Q3 &amp; SINTA), 21 pengabdian masyarakat, 42 Hak Cipta (HaKI), 7 buku, dan 20 seminar internasional.
+          </p>
+        </div>
+
+        <div class="portfolio-layout">
+          <!-- Left Filter Menu -->
+          <div class="portfolio-filter-card reveal" role="tablist" aria-label="Kategori Karya dan CV">
+            <button type="button" class="filter-btn active" data-mode="showcase" role="tab" aria-selected="true">Karya Pilihan (6)</button>
+            <button type="button" class="filter-btn" data-mode="archive" data-archive="penelitian" role="tab" aria-selected="false">Penelitian (59)</button>
+            <button type="button" class="filter-btn" data-mode="archive" data-archive="jurnal" role="tab" aria-selected="false">Publikasi Jurnal (38)</button>
+            <button type="button" class="filter-btn" data-mode="archive" data-archive="pengabdian" role="tab" aria-selected="false">Pengabdian (21)</button>
+            <button type="button" class="filter-btn" data-mode="archive" data-archive="haki" role="tab" aria-selected="false">Hak Cipta / HaKI (42)</button>
+            <button type="button" class="filter-btn" data-mode="archive" data-archive="buku" role="tab" aria-selected="false">Karya Buku (7)</button>
+            <button type="button" class="filter-btn" data-mode="archive" data-archive="seminar" role="tab" aria-selected="false">Seminar Ilmiah (20)</button>
+          </div>
+
+          <!-- Right Area: Showcase Grid OR Searchable CV Archive -->
+          <div class="portfolio-content-area">
+            <!-- Showcase 2-Column Visual Grid -->
+            <div class="portfolio-grid" id="portfolioGrid">
+              <article class="portfolio-card reveal" data-title="Relief Candi Jawa Timur & Konsep Siwa-Buddha" data-category="Arkeologi & Scopus Q1" data-client="Journal of Critical Reviews (Q1) • FIS UM" data-year="2020 - 2026" data-desc="Kajian mendalam mengenai fungsi dan harmoni nilai sosial-religius pada relief Garudeya di Candi Kidal, relief Aridarma di Candi Jago, serta pemetaan geospasial kisah Sri Tanjung di Candi Panataran, Jabung, dan Surawana.">
+                <img src="assets/karya-candi.svg" alt="Relief Candi Jawa Timur" />
+                <div class="portfolio-overlay">
+                  <span class="portfolio-cat">Arkeologi • Scopus Q1</span>
+                  <h4>Relief Candi Jawa Timur</h4>
+                  <span class="portfolio-view">Lihat Detail &rarr;</span>
+                </div>
+              </article>
+
+              <article class="portfolio-card reveal" data-title="Virtual Geoconservation UNESCO Global Geopark Ijen" data-category="Geokonservasi & Hilirisasi Riset" data-client="Int. Journal of Geoheritage and Parks (Scopus Q1)" data-year="2025 - 2026" data-desc="Integrasi teknologi geospasial dan Virtual Reality untuk konservasi Biosite, Geosite, dan Cultural Site masyarakat Osing di UNESCO Global Geopark Ijen, lengkap dengan Ensiklopedia Virtual dan peta sebaran tersertifikat HaKI.">
+                <img src="assets/karya-geopark.svg" alt="UNESCO Global Geopark Ijen" />
+                <div class="portfolio-overlay">
+                  <span class="portfolio-cat">Geokonservasi • Scopus Q1</span>
+                  <h4>UNESCO Global Geopark Ijen</h4>
+                  <span class="portfolio-view">Lihat Detail &rarr;</span>
+                </div>
+              </article>
+
+              <article class="portfolio-card reveal" data-title="VISUM: Virtual Tour Sejarah Lasem & Desa Padusan" data-category="Digital Heritage & VR/AR" data-client="Pertanika JSSH (Scopus Q2) • HaKI 000663204" data-year="2023 - 2026" data-desc="Pengembangan peta digital dan Virtual Tour berbasis Virtual Reality (VISUM) untuk materi Perang Kuning di Lasem abad XVIII, revitalisasi wisata sejarah Desa Padusan, serta media Augmented Reality bangunan Indis di Malang.">
+                <img src="assets/karya-lasem-vr.svg" alt="VISUM Virtual Tour Lasem" />
+                <div class="portfolio-overlay">
+                  <span class="portfolio-cat">Digital Heritage • Scopus Q2</span>
+                  <h4>VISUM: Virtual Tour Lasem</h4>
+                  <span class="portfolio-view">Lihat Detail &rarr;</span>
+                </div>
+              </article>
+
+              <article class="portfolio-card reveal" data-title="Kepulauan Rempah, Tidore & Selat Muria" data-category="Sejarah Maritim & Silang Budaya" data-client="Journal of Al-Tamaddun (Scopus Q1) • UM-PSU" data-year="2021 - 2026" data-desc="Riset jaringan perdagangan global dan masyarakat pluralistik di Kesultanan Tidore, Ambon-Lease, Banda, Malaka, hingga pemetaan toponimi kawasan Selat Muria abad XVI dengan metode Remote Sensing & GIS.">
+                <img src="assets/karya-maritim.svg" alt="Kepulauan Rempah dan Tidore" />
+                <div class="portfolio-overlay">
+                  <span class="portfolio-cat">Sejarah Maritim • Scopus Q1</span>
+                  <h4>Kepulauan Rempah &amp; Tidore</h4>
+                  <span class="portfolio-view">Lihat Detail &rarr;</span>
+                </div>
+              </article>
+
+              <article class="portfolio-card reveal" data-title="Digitalisasi Laboratorium & Museum Edukasi UM" data-category="Pendidikan Sejarah & Teknologi" data-client="iJIM (Scopus Q3) • Penugasan Institusional UM" data-year="2023 - 2026" data-desc="Transformasi Laboratorium Departemen Sejarah FIS UM dan Museum Pembelajaran UM melalui katalog digital, film dokumenter tokoh UM, serta integrasi AI & Deep Learning untuk guru sejarah se-Malang Raya.">
+                <img src="assets/karya-museum.svg" alt="Museum dan Lab Digital Sejarah UM" />
+                <div class="portfolio-overlay">
+                  <span class="portfolio-cat">Lab Digital • Scopus Q3</span>
+                  <h4>Museum &amp; Lab Digital Sejarah</h4>
+                  <span class="portfolio-view">Lihat Detail &rarr;</span>
+                </div>
+              </article>
+
+              <article class="portfolio-card reveal" data-title="7 Karya Buku Monograf, Buku Ajar & Ensiklopedia" data-category="Publikasi Buku" data-client="Mandiri & Internal Universitas Negeri Malang" data-year="2020 - 2026" data-desc="Meliputi monograf Candi Abang (2020), Hibriditas Kultural Masyarakat Ambon (2022), Kebudayaan Materi Kepulauan Rempah (2023), VR Historical Learning Media (2025), Buku Ajar Sejarah Kawasan Eropa (2025), Astaraja: Makam Penguasa Madhura (2026), dan Ensiklopedia Geopark Ijen (2026).">
+                <img src="assets/karya-monograf.svg" alt="Karya Buku dan Monograf" />
+                <div class="portfolio-overlay">
+                  <span class="portfolio-cat">7 Buku &amp; Monograf</span>
+                  <h4>Candi Abang hingga Astaraja</h4>
+                  <span class="portfolio-view">Lihat Detail &rarr;</span>
+                </div>
+              </article>
+            </div>
+
+            <!-- Interactive Archive Explorer (shown when selecting Penelitian/Jurnal/Pengabdian/HaKI/Buku/Seminar) -->
+            <div class="archive-panel is-hidden" id="archivePanel">
+              <div class="archive-toolbar">
+                <div class="archive-heading-wrap">
+                  <h3 id="archiveTitle">Daftar Penelitian</h3>
+                  <span class="archive-count-pill" id="archiveCount">59 entri</span>
+                </div>
+                <div class="archive-controls">
+                  <input type="search" id="archiveSearch" placeholder="Cari judul, jurnal, tahun, atau nomor HaKI..." aria-label="Cari arsip CV" />
+                  <select id="archiveYearFilter" aria-label="Filter tahun">
+                    <option value="all">Semua Tahun</option>
+                  </select>
+                </div>
+              </div>
+              <div class="archive-list" id="archiveList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES / KEAHLIAN SECTION ==================== -->
+    <section id="services" class="section services-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-title-wrap">
+            <span class="title-line"></span>
+            <h2 class="section-title">Bidang Keahlian</h2>
+            <span class="title-line"></span>
+          </div>
+          <p class="section-subtitle">
+            Fokus kepakaran akademik, riset interdisipliner, dan pengabdian masyarakat yang dikembangkan secara berkelanjutan.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 21h18"></path>
+                <path d="M5 21V10l7-5 7 5v11"></path>
+                <path d="M9 21v-6h6v6"></path>
+              </svg>
+            </div>
+            <h3>Arkeologi &amp; Kajian Percandian</h3>
+            <p>Analisis ikonografi relief candi masa Singhasari-Majapahit (Candi Jago, Kidal, Panataran, Surowono), arsitektur sakral, dan pelestarian cagar budaya.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <h3>Sejarah Maritim &amp; Silang Budaya</h3>
+            <p>Riset jaringan niaga dan persilangan budaya di Kepulauan Rempah (Ambon-Lease, Banda, Tidore), Malaka, Lasem, dan kawasan Selat Muria.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+                <line x1="8" y1="2" x2="8" y2="18"></line>
+                <line x1="16" y1="6" x2="16" y2="22"></line>
+              </svg>
+            </div>
+            <h3>Digital Heritage (VR / AR / GIS)</h3>
+            <p>Pengembangan virtual tour situs sejarah (VISUM), geokonservasi UNESCO Global Geopark Ijen, Augmented Reality cagar budaya, dan remote sensing GIS.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3>Inovasi Pembelajaran Sejarah</h3>
+            <p>Perancangan model pembelajaran HARMONIS, MICAYA, Ecopedagogy, edutainment sejarah lokal, serta integrasi AI &amp; Deep Learning untuk mahasiswa PPG.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>Pengabdian &amp; Penguatan MGMP</h3>
+            <p>Pelatihan guru sejarah MGMP se-Jawa Timur, sekolah lapangan Majapahit, branding desa wisata budaya, hingga diplomasi wastra Nusantara.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <h3>Konsultan, Narasumber &amp; Reviewer</h3>
+            <p>Reviewer jurnal internasional (Frontiers in Education, Cogent Arts &amp; Humanities), pemakalah kunci konferensi, serta penulis monograf dan buku ajar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-title-wrap">
+            <span class="title-line"></span>
+            <h2 class="section-title">Kontak</h2>
+            <span class="title-line"></span>
+          </div>
+          <p class="section-subtitle">
+            Terbuka untuk kolaborasi riset, pengabdian masyarakat, undangan narasumber seminar, maupun korespondensi akademik di Universitas Negeri Malang.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Light Card: Contact Info -->
+          <div class="contact-info-card reveal">
+            <h3>Informasi Kontak</h3>
+            <p class="contact-info-intro">
+              Silakan hubungi melalui alamat kantor Fakultas Ilmu Sosial UM atau email institusi berikut.
+            </p>
+
+            <div class="contact-info-items">
+              <div class="contact-info-row">
+                <div class="contact-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Alamat Kantor</h4>
+                  <p>Jl. Semarang No. 5, Malang</p>
+                  <p>Universitas Negeri Malang</p>
+                </div>
+              </div>
+
+              <div class="contact-info-row">
+                <div class="contact-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="2" width="16" height="20" rx="1"></rect>
+                    <line x1="9" y1="7" x2="10" y2="7"></line>
+                    <line x1="14" y1="7" x2="15" y2="7"></line>
+                    <line x1="9" y1="11" x2="10" y2="11"></line>
+                    <line x1="14" y1="11" x2="15" y2="11"></line>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Afiliasi Institusi</h4>
+                  <p>Fakultas Ilmu Sosial, Universitas Negeri Malang</p>
+                  <p>Lektor Kepala • Wakil Dekan II</p>
+                </div>
+              </div>
+
+              <div class="contact-info-row">
+                <div class="contact-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <polyline points="3 7 12 13 21 7"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Alamat Email</h4>
+                  <p>deny.yudo.fis@um.ac.id</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Dark Card: Get In Touch Form -->
+          <div class="contact-form-card reveal">
+            <h3>Kirim Pesan</h3>
+            <p class="contact-form-intro">
+              Sampaikan keperluan kolaborasi penelitian, bimbingan akademik, atau undangan kegiatan melalui formulir di bawah ini.
+            </p>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <input type="text" id="contactName" name="name" placeholder="Nama Anda" required />
+                </div>
+                <div class="form-group">
+                  <input type="email" id="contactEmail" name="email" placeholder="Email Anda" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <input type="text" id="contactSubject" name="subject" placeholder="Subjek" required />
+              </div>
+
+              <div class="form-group">
+                <textarea id="contactMessage" name="message" rows="6" placeholder="Tulis pesan Anda..." required></textarea>
+              </div>
+
+              <div class="form-submit-wrap">
+                <button type="submit" class="btn btn-primary-pill">Kirim Pesan</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="currentYear">2026</span> <strong>Dr. Deny Yudo Wahyudi, S.Pd, M.Hum</strong> — Fakultas Ilmu Sosial, Universitas Negeri Malang.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Scroll to Top Button -->
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Portfolio Project Lightbox Modal -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-image-wrap">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="modal-category" id="modalCategory"></span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc"></p>
+        <div class="modal-meta">
+          <div><span>Publikasi / Afiliasi:</span> <strong id="modalClient"></strong></div>
+          <div><span>Periode:</span> <strong id="modalYear"></strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="cv-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

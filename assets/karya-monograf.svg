@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#242424"/>
+      <stop offset="100%" stop-color="#161616"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g6)"/>
+  <!-- Open Book / Monograph -->
+  <g fill="none" stroke="#edeae6" stroke-width="1.8" opacity="0.32">
+    <path d="M235,165 Q320,145 400,175 Q480,145 565,165 L565,355 Q480,335 400,365 Q320,335 235,355 Z"/>
+    <line x1="400" y1="175" x2="400" y2="365"/>
+    <line x1="265" y1="210" x2="370" y2="210"/>
+    <line x1="265" y1="240" x2="370" y2="240"/>
+    <line x1="265" y1="270" x2="350" y2="270"/>
+    <line x1="430" y1="210" x2="535" y2="210"/>
+    <line x1="430" y1="240" x2="535" y2="240"/>
+    <line x1="430" y1="270" x2="510" y2="270"/>
+  </g>
+  <rect x="52" y="52" width="164" height="30" rx="15" fill="#edeae6"/>
+  <text x="134" y="72" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#1f1919">KARYA BUKU (7)</text>
+  <text x="52" y="486" font-family="sans-serif" font-size="15" font-weight="600" letter-spacing="2" fill="#d0ccc6">MONOGRAF &amp; BUKU AJAR</text>
+  <text x="52" y="526" font-family="sans-serif" font-size="28" font-weight="700" fill="#f5f2ed">Candi Abang hingga Astaraja</text>
+  <text x="52" y="556" font-family="sans-serif" font-size="15" fill="#a09d98">6 Monograf &amp; Buku Ajar Ber-ISBN • Sejarah &amp; Arkeologi</text>
+</svg>

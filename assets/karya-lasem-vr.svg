@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#25222c"/>
+      <stop offset="100%" stop-color="#17151c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g3)"/>
+  <!-- VR / Geospatial Grid -->
+  <g fill="none" stroke="#c6b8e3" stroke-width="1.5" opacity="0.25">
+    <rect x="260" y="135" width="280" height="190" rx="18"/>
+    <circle cx="345" cy="230" r="42"/>
+    <circle cx="455" cy="230" r="42"/>
+    <line x1="200" y1="365" x2="600" y2="365"/>
+    <line x1="240" y1="395" x2="560" y2="395"/>
+  </g>
+  <rect x="52" y="52" width="174" height="30" rx="15" fill="#edeae6"/>
+  <text x="139" y="72" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#1f1919">DIGITAL HERITAGE</text>
+  <text x="52" y="486" font-family="sans-serif" font-size="15" font-weight="600" letter-spacing="2" fill="#c6b8e3">SCOPUS Q2 &amp; HAK CIPTA</text>
+  <text x="52" y="526" font-family="sans-serif" font-size="28" font-weight="700" fill="#f5f2ed">VISUM: Virtual Tour Lasem</text>
+  <text x="52" y="556" font-family="sans-serif" font-size="15" fill="#ada7ba">Virtual Reality Sejarah &amp; Budaya Abad XVIII • Desa Padusan</text>
+</svg>

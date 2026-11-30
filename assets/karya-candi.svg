@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a2623"/>
+      <stop offset="100%" stop-color="#191715"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g1)"/>
+  <circle cx="640" cy="140" r="180" fill="#edeae6" opacity="0.04"/>
+  <!-- Stylized Javanese Temple Silhouette -->
+  <g fill="none" stroke="#edeae6" stroke-width="2" opacity="0.45">
+    <rect x="230" y="390" width="340" height="44" rx="2"/>
+    <rect x="265" y="340" width="270" height="50" rx="2"/>
+    <rect x="300" y="285" width="200" height="55" rx="2"/>
+    <polygon points="335,285 400,195 465,285"/>
+    <rect x="372" y="325" width="56" height="109" fill="#edeae6" fill-opacity="0.08"/>
+    <circle cx="400" cy="250" r="14"/>
+  </g>
+  <rect x="52" y="52" width="142" height="30" rx="15" fill="#edeae6"/>
+  <text x="123" y="72" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#1f1919">ARKEOLOGI</text>
+  <text x="52" y="486" font-family="sans-serif" font-size="15" font-weight="600" letter-spacing="2" fill="#b8b0a6">SCOPUS Q1 &amp; PENELITIAN</text>
+  <text x="52" y="526" font-family="sans-serif" font-size="28" font-weight="700" fill="#f5f2ed">Relief Candi Jawa Timur</text>
+  <text x="52" y="556" font-family="sans-serif" font-size="15" fill="#a8a096">Candi Jago • Kidal • Panataran • Surowono</text>
+</svg>
